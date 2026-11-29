@@ -93,4 +93,16 @@ src/settings.rs        saved settings
 src/ui/                screens and flat dark theme
 ```
 
-Not affiliated with EA, Codemasters, Formula 1 or the FIA. MIT license.
+## Project Credits
+
+PitComms is an independent open-source project created and maintained by me, with significant assistance from AI tools during development and implementation.
+
+The project was designed around making race engineering telemetry, strategy analysis and radio communication accessible to everyone, without requiring paid software or subscriptions.
+
+AI-assisted development was used for parts of the codebase, including Rust implementation, debugging and feature development. I oversee the project's direction, requirements, testing and ongoing maintenance.
+
+Contributions, feedback and improvements are welcome.
+
+Released under the MIT License.
+
+**Not affiliated with EA, Codemasters, Formula 1 or the FIA. MIT license.**

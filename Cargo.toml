@@ -1,0 +1,26 @@
+[package]
+name = "pitcomms"
+version = "0.1.0"
+edition = "2021"
+description = "Open source AI race engineer for EA SPORTS F1 25 and F1 26 telemetry"
+license = "MIT"
+build = "build.rs"
+
+[dependencies]
+# Versions are pinned to minor releases so the API used in this source stays valid.
+eframe = { version = "0.31", default-features = false, features = ["default_fonts", "glow"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ureq = { version = "2", features = ["json"] }
+rodio = { version = "0.20", default-features = false }
+tts = "0.26"
+
+[target.'cfg(windows)'.build-dependencies]
+winres = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+# Do not pack or compress the exe (no UPX). Packers are the most common cause of antivirus false positives.
